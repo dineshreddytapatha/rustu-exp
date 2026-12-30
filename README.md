@@ -28,14 +28,6 @@ rustyfiles is a high-performance file manager that never freezes, even with 100,
 - **Convert**: Pictures, sound, video, documents, tables
 - **Preview**: Images, code, text, videos, archives
 
-## Installation
-
-Download from [Releases](https://github.com/your-username/your-repo/releases) or visit [rustyfiles.com](https://rustyfiles.com).
-
-## License
-
-This project is available under the MIT License.
-
 ## Quick Links
 
 - [GitHub Repository](https://github.com/your-username/your-repo)
