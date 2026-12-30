@@ -44,7 +44,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="Son sürüm" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="İndirmeler" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="İndirmeler" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 ve ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="Apple silicon ve Intel üzerinde macOS 26, beta" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux, x86-64 ve ARM, beta" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -552,7 +552,7 @@ Her kısayol Ayarlar › Klavye ve fare altında değiştirilebilir: bir komuta 
 | `crates/rustdecoder` | Kendi video motorumuz, üzerinde çalışılıyor: MP4/MOV ve MKV/WebM; H.264, HEVC, VP9 ve AV1, D3D11 Video üzerinden ekran kartında çözülür ve testlerinde ffmpeg / dav1d ile bit bit aynıdır; ProRes ve DNxHR CPU'da; ses ve A/V senkronu ([tasarım](../design/rustdecoder.md)) |
 | `macos/`, `crates/rf-mac` | macOS uygulaması (AppKit) ve Rust çekirdeğine köprüsü |
 
-Windows arayüzü, Zed editörünün altyapısı olan [GPUI](https://gpui.rs) ile yapıldı. Kendi çatallamamız (fork) üzerinden kullanılır; neler eklediği FORK.md dosyasında yazar: [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+Windows arayüzü, Zed editörünün altyapısı olan [GPUI](https://gpui.rs) ile yapıldı. Kendi çatallamamız (fork) üzerinden kullanılır; neler eklediği FORK.md dosyasında yazar: [your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -664,9 +664,9 @@ ve [Doto](https://fonts.google.com/specimen/Doto) kullanılır. Yerleşik arayü
 Yalnızca bu depodan, deponun GitHub Actions yayın iş akışıyla derlenen dosyalar imzalanır ve her sürüm imzalanmadan önce elle
 onaylanır. Başka projelerden gelip rustyfiles ile birlikte dağıtılan programları biz imzalamayız.
 
-- Commit yapanlar ve inceleyenler: [gelenmedya](https://github.com/your-username). Diğer katkıcıların pull request'leri birleştirilmeden
+- Commit yapanlar ve inceleyenler: [your-username](https://github.com/your-username). Diğer katkıcıların pull request'leri birleştirilmeden
   önce onlar tarafından incelenir.
-- Onaylayanlar: [gelenmedya](https://github.com/your-username).
+- Onaylayanlar: [your-username](https://github.com/your-username).
 
 Gizlilik: rustyfiles'ta telemetri yoktur. Kullanıcı ya da programı kuran veya işleten kişi açıkça istemedikçe, bu program ağa bağlı başka
 sistemlere hiçbir bilgi aktarmaz. Kurabileceği bağlantılar ve her birinin nasıl kapatılacağı

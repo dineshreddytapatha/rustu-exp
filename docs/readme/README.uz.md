@@ -44,7 +44,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="Soʻnggi versiya" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Yuklab olishlar" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Yuklab olishlar" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 va ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26, Apple silicon va Intel, beta" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux, x86-64 va ARM, beta" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -459,7 +459,7 @@ Hamma tugmalar birikmasini Settings › Keyboard and mouse boʻlimida oʻzgartir
 | `crates/rustdecoder` | Oʻz video mexanizmimiz, ish davom etmoqda: MP4/MOV va MKV/WebM; H.264, HEVC, VP9 va AV1 videokartada D3D11 Video orqali dekodlanadi, testlarda ffmpeg / dav1d bilan bitma-bit bir xil; ProRes va DNxHR CPU da; ovoz va tasvir sinxronligi ([loyihasi](../design/rustdecoder.md)) |
 | `macos/`, `crates/rf-mac` | macOS dasturi (AppKit) va uning Rust yadrosiga koʻprigi |
 
-Windows interfeysi [GPUI](https://gpui.rs) yordamida qurilgan, Zed kod muharriri ham shuning asosida ishlaydi. Biz uning oʻzimiz oʻzgartirgan nusxasidan (fork) foydalanamiz; unga nimalar qoʻshilgani FORK.md faylida yozilgan: [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+Windows interfeysi [GPUI](https://gpui.rs) yordamida qurilgan, Zed kod muharriri ham shuning asosida ishlaydi. Biz uning oʻzimiz oʻzgartirgan nusxasidan (fork) foydalanamiz; unga nimalar qoʻshilgani FORK.md faylida yozilgan: [your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -549,8 +549,8 @@ Kodni bepul imzolash xizmatini [SignPath.io](https://about.signpath.io) koʻrsat
 
 Faqat shu repozitoriydagi koddan, uning GitHub Actions reliz jarayonida yigʻilgan fayllar imzolanadi va har bir reliz imzolanishidan oldin odam tomonidan tasdiqlanadi. Boshqa loyihalardan olinib, rustyfiles bilan birga tarqatiladigan dasturlarni biz imzolamaymiz.
 
-- Kod kirituvchilar va tekshiruvchilar: [gelenmedya](https://github.com/your-username). Boshqa ishtirokchilarning pull requestlari qoʻshilishidan oldin ular tomonidan tekshiriladi.
-- Tasdiqlovchilar: [gelenmedya](https://github.com/your-username).
+- Kod kirituvchilar va tekshiruvchilar: [your-username](https://github.com/your-username). Boshqa ishtirokchilarning pull requestlari qoʻshilishidan oldin ular tomonidan tekshiriladi.
+- Tasdiqlovchilar: [your-username](https://github.com/your-username).
 
 Maxfiylik: rustyfiles sizdan foydalanish maʼlumotlarini yigʻmaydi (telemetriya yoʻq). Foydalanuvchi yoki dasturni oʻrnatgan yoxud boshqarayotgan shaxs aniq soʻramaguncha, bu dastur tarmoqdagi boshqa tizimlarga hech qanday maʼlumot uzatmaydi. U qanday ulanishlarni amalga oshirishi mumkinligi va har birini qanday oʻchirish [maxfiylik siyosatida](../../PRIVACY.md) yozilgan.
 

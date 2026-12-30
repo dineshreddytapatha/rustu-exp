@@ -47,7 +47,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="آخرین نسخه" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="دانلودها" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="دانلودها" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11، روی x64 و ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26 روی Apple silicon و Intel، نسخه‌ی بتا" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux، ‏x86-64 و ARM، نسخه‌ی بتا" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -638,7 +638,7 @@ cd rustyfiles
 
 رابط کاربری Windows با [GPUI](https://gpui.rs) ساخته شده، چارچوب پشت ویرایشگر Zed. rustyfiles از fork خودمان استفاده می‌کند و
 چیزهایی که این fork اضافه می‌کند در فایل FORK.md آن آمده است:
-[gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+[your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -749,9 +749,9 @@ DirectLook ایده‌ی Quick Look در macOS را دنبال می‌کند، �
 فقط فایل‌هایی امضا می‌شوند که GitHub Actions در روند انتشار همین مخزن ساخته باشد، و هر نسخه پیش از امضا دستی تأیید می‌شود.
 برنامه‌هایی را که از پروژه‌های دیگر می‌آیند و همراه rustyfiles منتشر می‌شوند ما امضا نمی‌کنیم.
 
-- ثبت‌کنندگان و بازبین‌ها: [gelenmedya](https://github.com/your-username). آن‌ها pull requestهای مشارکت‌کنندگان دیگر را پیش از ادغام
+- ثبت‌کنندگان و بازبین‌ها: [your-username](https://github.com/your-username). آن‌ها pull requestهای مشارکت‌کنندگان دیگر را پیش از ادغام
   بازبینی می‌کنند.
-- تأییدکنندگان: [gelenmedya](https://github.com/your-username).
+- تأییدکنندگان: [your-username](https://github.com/your-username).
 
 حریم خصوصی: rustyfiles هیچ داده‌ای درباره‌ی استفاده‌ی شما جمع نمی‌کند (بدون telemetry). این برنامه هیچ اطلاعاتی را به سیستم‌های دیگر
 در شبکه منتقل نمی‌کند، مگر اینکه کاربر یا کسی که آن را نصب یا اداره می‌کند مشخصاً بخواهد. اتصال‌هایی که می‌تواند برقرار کند و راه خاموش

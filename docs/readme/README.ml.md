@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="ഏറ്റവും പുതിയ പതിപ്പ്" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="ഡൗൺലോഡുകൾ" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="ഡൗൺലോഡുകൾ" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 ഉം ARM64 ഉം" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="Apple silicon, Intel എന്നിവയിലെ macOS 26, ബീറ്റ" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux, x86-64, ARM, ബീറ്റ" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -525,7 +525,7 @@ cd rustyfiles
 | `crates/rustdecoder` | ഞങ്ങളുടെ സ്വന്തം വീഡിയോ എഞ്ചിൻ, നിർമ്മാണത്തിലാണ്: MP4/MOV, MKV/WebM; D3D11 Video വഴി ഗ്രാഫിക്സ് കാർഡിൽ ഡീകോഡ് ചെയ്ത H.264, HEVC, VP9, AV1 (പരിശോധനകളിൽ ffmpeg / dav1d-ന് സമാനമായ ബിറ്റ്-ബൈ-ബിറ്റ് ഫലങ്ങളോടെ); CPU-വിൽ ProRes, DNxHR; ഓഡിയോയും A/V സിങ്കും ([രൂപകൽപ്പന](../design/rustdecoder.md)) |
 | `macos/`, `crates/rf-mac` | macOS ആപ്പും (AppKit) Rust കോറുമായുള്ള അതിന്റെ ബ്രിഡ്ജും |
 
-Zed എഡിറ്ററിന് പിന്നിലുള്ള ഫ്രെയിംവർക്കായ [GPUI](https://gpui.rs) ഉപയോഗിച്ചാണ് Windows ഇന്റർഫേസ് നിർമ്മിച്ചിരിക്കുന്നത്. ഞങ്ങളുടെ സ്വന്തം ഫോർക്കിലൂടെയാണ് ഇത് ഉപയോഗിക്കുന്നത്; ഫോർക്ക് ചേർക്കുന്നത് എന്തെന്ന് അതിന്റെ FORK.md-ൽ ഉണ്ട്: [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+Zed എഡിറ്ററിന് പിന്നിലുള്ള ഫ്രെയിംവർക്കായ [GPUI](https://gpui.rs) ഉപയോഗിച്ചാണ് Windows ഇന്റർഫേസ് നിർമ്മിച്ചിരിക്കുന്നത്. ഞങ്ങളുടെ സ്വന്തം ഫോർക്കിലൂടെയാണ് ഇത് ഉപയോഗിക്കുന്നത്; ഫോർക്ക് ചേർക്കുന്നത് എന്തെന്ന് അതിന്റെ FORK.md-ൽ ഉണ്ട്: [your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -616,9 +616,9 @@ macOS-ന്റെ Quick Look-ന്റെയും, അത് ആദ്യമ�
 ഈ റിപ്പോസിറ്ററിയിൽ നിന്ന് അതിന്റെ GitHub Actions റിലീസ് വർക്ക്ഫ്ലോ നിർമ്മിക്കുന്ന ഫയലുകൾ മാത്രമാണ് സൈൻ ചെയ്യുന്നത്, സൈൻ ചെയ്യുന്നതിന് മുമ്പ്
 ഓരോ റിലീസും നേരിട്ട് അംഗീകരിക്കുന്നു. മറ്റ് പ്രോജക്റ്റുകളിൽ നിന്ന് വന്ന് rustyfiles-നൊപ്പം വിതരണം ചെയ്യുന്ന പ്രോഗ്രാമുകൾ ഞങ്ങൾ സൈൻ ചെയ്യുന്നില്ല.
 
-- കമ്മിറ്റർമാരും റിവ്യൂവർമാരും: [gelenmedya](https://github.com/your-username). മറ്റ് സംഭാവകരുടെ പുൾ റിക്വസ്റ്റുകൾ മെർജ് ചെയ്യുന്നതിന്
+- കമ്മിറ്റർമാരും റിവ്യൂവർമാരും: [your-username](https://github.com/your-username). മറ്റ് സംഭാവകരുടെ പുൾ റിക്വസ്റ്റുകൾ മെർജ് ചെയ്യുന്നതിന്
   മുമ്പ് അവർ പരിശോധിക്കുന്നു.
-- അംഗീകരിക്കുന്നവർ: [gelenmedya](https://github.com/your-username).
+- അംഗീകരിക്കുന്നവർ: [your-username](https://github.com/your-username).
 
 സ്വകാര്യത: rustyfiles-ൽ ടെലിമെട്രി ഇല്ല. ഉപയോക്താവോ ഇത് ഇൻസ്റ്റാൾ ചെയ്യുകയോ പ്രവർത്തിപ്പിക്കുകയോ ചെയ്യുന്ന വ്യക്തിയോ പ്രത്യേകമായി
 ആവശ്യപ്പെടാത്തപക്ഷം ഈ പ്രോഗ്രാം മറ്റ് നെറ്റ്‌വർക്ക് സിസ്റ്റങ്ങളിലേക്ക് ഒരു വിവരവും കൈമാറില്ല. ഇതിന് ഉണ്ടാക്കാവുന്ന കണക്ഷനുകളും, ഓരോന്നും

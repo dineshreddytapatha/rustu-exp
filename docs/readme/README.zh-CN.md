@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="下载次数" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="下载次数" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11，x64 与 ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26，Apple 芯片与 Intel，测试版" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux，x86-64 与 ARM，测试版" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -510,7 +510,7 @@ cd rustyfiles
 | `crates/rustdecoder` | 我们自研的视频引擎，仍在开发中：支持 MP4/MOV 与 MKV/WebM；H.264、HEVC、VP9 和 AV1 通过 D3D11 Video 在显卡上解码，在其测试中与 ffmpeg / dav1d 逐位一致；ProRes 与 DNxHR 在 CPU 上解码；音频以及音视频同步（[设计文档](../design/rustdecoder.md)） |
 | `macos/`，`crates/rf-mac` | macOS 应用（AppKit）及其与 Rust 核心之间的桥接 |
 
-Windows 界面使用 [GPUI](https://gpui.rs) 构建，这是 Zed 编辑器背后的框架。我们通过自己的分支使用它，分支增加的内容见其 FORK.md： [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui)。
+Windows 界面使用 [GPUI](https://gpui.rs) 构建，这是 Zed 编辑器背后的框架。我们通过自己的分支使用它，分支增加的内容见其 FORK.md： [your-username/rf-gpui](https://github.com/your-username/rf-gpui)。
 
 </details>
 
@@ -610,8 +610,8 @@ rarchive 的 RAR 格式知识则来自 Alexander Roshal 的 UnRAR 源代码。
 
 只有由本仓库的 GitHub Actions 发布工作流从本仓库构建的文件才会签名，并且每个版本在签名前都要经人工批准。来自其他项目、随 rustyfiles 一起分发的程序不由我们签名。
 
-- 提交者与审查者：[gelenmedya](https://github.com/your-username)。其他贡献者的 Pull Request 在合并前由其审查。
-- 批准者：[gelenmedya](https://github.com/your-username)。
+- 提交者与审查者：[your-username](https://github.com/your-username)。其他贡献者的 Pull Request 在合并前由其审查。
+- 批准者：[your-username](https://github.com/your-username)。
 
 隐私：rustyfiles 没有任何遥测。除非用户或安装、运行本程序的人明确要求，本程序不会向其他联网系统传输任何信息。它可能建立的连接以及如何逐一关闭，列在[隐私政策](../../PRIVACY.md)中。
 

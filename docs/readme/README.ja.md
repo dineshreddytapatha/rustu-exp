@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="最新バージョン" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="ダウンロード数" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="ダウンロード数" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11、x64 と ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26、Apple silicon と Intel、ベータ版" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux、x86-64 と ARM、ベータ版" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -460,7 +460,7 @@ cd rustyfiles
 | `crates/rustdecoder` | 自前の動画エンジン、作業中: MP4/MOV と MKV/WebM。H.264、HEVC、VP9、AV1 は D3D11 Video を通してグラフィックスカードでデコードし、そのテストでは ffmpeg / dav1d とビット単位で一致。ProRes と DNxHR は CPU で。音声と A/V の同期（[設計](../design/rustdecoder.md)） |
 | `macos/`、`crates/rf-mac` | macOS アプリ（AppKit）と Rust コアへのブリッジ |
 
-Windows のインターフェースは [GPUI](https://gpui.rs) で作られています。Zed エディターを支えるフレームワークです。私たち自身のフォークを通して使っており、フォークで加えたものはその FORK.md にあります: [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui)。
+Windows のインターフェースは [GPUI](https://gpui.rs) で作られています。Zed エディターを支えるフレームワークです。私たち自身のフォークを通して使っており、フォークで加えたものはその FORK.md にあります: [your-username/rf-gpui](https://github.com/your-username/rf-gpui)。
 
 </details>
 
@@ -550,8 +550,8 @@ DirectLook は macOS の Quick Look の考え方に従い、Windows にそれを
 
 署名されるのは、このリポジトリから GitHub Actions のリリースワークフローでビルドされたファイルだけで、どのリリースも署名の前に手作業で承認されます。他のプロジェクトのもので rustyfiles に同梱されるプログラムには、私たちは署名しません。
 
-- コミッターとレビュアー: [gelenmedya](https://github.com/your-username)。他のコントリビューターからのプルリクエストは、マージ前にこの担当者がレビューします。
-- 承認者: [gelenmedya](https://github.com/your-username)。
+- コミッターとレビュアー: [your-username](https://github.com/your-username)。他のコントリビューターからのプルリクエストは、マージ前にこの担当者がレビューします。
+- 承認者: [your-username](https://github.com/your-username)。
 
 プライバシー: rustyfiles にテレメトリーはありません。このプログラムは、ユーザー、またはインストールや運用を行う人が明示的に要求しない限り、ネットワークに接続された他のシステムへ情報を送信しません。行う可能性のある接続と、それぞれを無効にする方法は、[プライバシーポリシー](../../PRIVACY.md)に記載しています。
 

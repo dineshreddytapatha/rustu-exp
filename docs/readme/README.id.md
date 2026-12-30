@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="Versi terbaru" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Jumlah unduhan" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Jumlah unduhan" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 dan ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26 pada Apple silicon dan Intel, beta" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux, x86-64 dan ARM, beta" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -625,7 +625,7 @@ Setiap pintasan bisa diubah di Pengaturan › Keyboard dan mouse: klik sebuah pe
 | `crates/rustdecoder` | Mesin video kami sendiri, masih dikerjakan: MP4/MOV dan MKV/WebM; H.264, HEVC, VP9, dan AV1 didekode di kartu grafis lewat D3D11 Video, bit-exact dengan ffmpeg / dav1d dalam pengujiannya; ProRes dan DNxHR di CPU; audio dan sinkronisasi A/V ([desain](../design/rustdecoder.md)) |
 | `macos/`, `crates/rf-mac` | Aplikasi macOS (AppKit) dan jembatannya ke inti Rust |
 
-Antarmuka Windows dibangun dengan [GPUI](https://gpui.rs), framework di balik editor Zed. GPUI dipakai melalui fork kami sendiri; apa yang ditambahkannya ada di FORK.md: [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+Antarmuka Windows dibangun dengan [GPUI](https://gpui.rs), framework di balik editor Zed. GPUI dipakai melalui fork kami sendiri; apa yang ditambahkannya ada di FORK.md: [your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -740,9 +740,9 @@ Penandatanganan kode gratis disediakan oleh [SignPath.io](https://about.signpath
 Hanya file yang dibangun dari repositori ini oleh alur kerja rilis GitHub Actions-nya yang ditandatangani, dan setiap rilis disetujui secara manual sebelum
 ditandatangani. Program dari proyek lain yang disertakan bersama rustyfiles tidak kami tandatangani.
 
-- Committer dan peninjau: [gelenmedya](https://github.com/your-username). Pull request dari kontributor lain ditinjau olehnya
+- Committer dan peninjau: [your-username](https://github.com/your-username). Pull request dari kontributor lain ditinjau olehnya
   sebelum digabungkan.
-- Pemberi persetujuan: [gelenmedya](https://github.com/your-username).
+- Pemberi persetujuan: [your-username](https://github.com/your-username).
 
 Privasi: rustyfiles tidak memiliki telemetri. Program ini tidak akan mengirimkan informasi apa pun ke sistem lain di jaringan kecuali diminta
 secara khusus oleh pengguna atau orang yang menginstal atau menjalankannya. Koneksi yang bisa dibuatnya, dan cara mematikan masing-masing, tercantum dalam

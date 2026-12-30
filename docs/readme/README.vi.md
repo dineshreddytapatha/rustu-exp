@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="Phiên bản mới nhất" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Lượt tải" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Lượt tải" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 và ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26 trên Apple silicon và Intel, bản beta" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux, x86-64 và ARM, bản beta" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -624,7 +624,7 @@ Mọi phím tắt đều đổi được trong Cài đặt › Bàn phím và ch
 | `crates/rustdecoder` | Bộ máy video của chính chúng tôi, đang thực hiện: MP4/MOV và MKV/WebM; H.264, HEVC, VP9 và AV1 giải mã trên card đồ họa qua D3D11 Video, khớp từng bit với ffmpeg / dav1d trong các bài kiểm thử; ProRes và DNxHR trên CPU; âm thanh và đồng bộ A/V ([thiết kế](../design/rustdecoder.md)) |
 | `macos/`, `crates/rf-mac` | Ứng dụng macOS (AppKit) và cầu nối của nó tới lõi Rust |
 
-Giao diện Windows được xây bằng [GPUI](https://gpui.rs), framework đứng sau trình soạn thảo Zed. rustyfiles dùng nó qua bản fork của chính mình; những gì bản fork thêm vào có trong FORK.md: [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+Giao diện Windows được xây bằng [GPUI](https://gpui.rs), framework đứng sau trình soạn thảo Zed. rustyfiles dùng nó qua bản fork của chính mình; những gì bản fork thêm vào có trong FORK.md: [your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -739,9 +739,9 @@ Dịch vụ ký mã miễn phí do [SignPath.io](https://about.signpath.io) cung
 Chỉ những tệp được workflow phát hành trên GitHub Actions biên dịch từ kho mã này mới được ký, và mỗi bản phát hành đều được duyệt thủ công trước khi
 ký. Các chương trình của dự án khác đi kèm rustyfiles không do chúng tôi ký.
 
-- Người commit và người review: [gelenmedya](https://github.com/your-username). Pull request của những người đóng góp khác được người này review
+- Người commit và người review: [your-username](https://github.com/your-username). Pull request của những người đóng góp khác được người này review
   trước khi gộp.
-- Người phê duyệt: [gelenmedya](https://github.com/your-username).
+- Người phê duyệt: [your-username](https://github.com/your-username).
 
 Quyền riêng tư: rustyfiles không thu thập dữ liệu từ xa (telemetry). Chương trình này sẽ không chuyển bất kỳ thông tin nào tới hệ thống khác qua mạng trừ khi
 người dùng, hoặc người cài đặt hay vận hành nó, yêu cầu cụ thể. Các kết nối nó có thể tạo và cách tắt từng kết nối được liệt kê trong

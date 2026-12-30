@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="Ultima versione" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Download effettuati" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Download effettuati" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 e ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26 su Apple silicon e Intel, beta" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux, x86-64 e ARM, beta" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -624,7 +624,7 @@ Ogni scorciatoia si può cambiare in Impostazioni › Tastiera e mouse: clicca s
 | `crates/rustdecoder` | Il nostro motore video, in lavorazione: MP4/MOV e MKV/WebM; H.264, HEVC, VP9 e AV1 decodificati sulla scheda grafica tramite D3D11 Video, identici al bit a ffmpeg / dav1d nei suoi test; ProRes e DNxHR sulla CPU; audio e sincronizzazione A/V ([progettazione](../design/rustdecoder.md)) |
 | `macos/`, `crates/rf-mac` | L'app per macOS (AppKit) e il suo ponte verso il nucleo in Rust |
 
-L'interfaccia Windows è costruita con [GPUI](https://gpui.rs), il framework che sta dietro all'editor Zed. Lo usiamo attraverso un nostro fork; ciò che aggiunge è nel suo FORK.md: [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+L'interfaccia Windows è costruita con [GPUI](https://gpui.rs), il framework che sta dietro all'editor Zed. Lo usiamo attraverso un nostro fork; ciò che aggiunge è nel suo FORK.md: [your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -739,9 +739,9 @@ Firma del codice gratuita fornita da [SignPath.io](https://about.signpath.io), c
 Vengono firmati solo i file compilati da questo repository dal suo workflow di rilascio su GitHub Actions, e ogni versione viene approvata a mano prima di
 essere firmata. I programmi che provengono da altri progetti e sono distribuiti insieme a rustyfiles non sono firmati da noi.
 
-- Committer e revisori: [gelenmedya](https://github.com/your-username). Le pull request di altri contributori vengono esaminate da questo account
+- Committer e revisori: [your-username](https://github.com/your-username). Le pull request di altri contributori vengono esaminate da questo account
   prima di essere unite.
-- Approvatori: [gelenmedya](https://github.com/your-username).
+- Approvatori: [your-username](https://github.com/your-username).
 
 Privacy: rustyfiles non ha telemetria. Questo programma non trasferisce alcuna informazione ad altri sistemi in rete se non su richiesta esplicita
 dell'utente o di chi lo installa o lo gestisce. Le connessioni che può effettuare, e come disattivare ciascuna, sono elencate

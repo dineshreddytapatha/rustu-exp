@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="Nieuwste versie" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Aantal downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Aantal downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 en ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26 op Apple silicon en Intel, bèta" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux, x86-64 en ARM, bèta" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -626,7 +626,7 @@ Elke sneltoets kun je wijzigen in Instellingen › Toetsenbord en muis: klik op 
 | `crates/rustdecoder` | Onze eigen video-engine, nog in ontwikkeling: MP4/MOV en MKV/WebM; H.264, HEVC, VP9 en AV1 gedecodeerd op de grafische kaart via D3D11 Video, in de tests bit-exact met ffmpeg / dav1d; ProRes en DNxHR op de CPU; audio en A/V-synchronisatie ([ontwerp](../design/rustdecoder.md)) |
 | `macos/`, `crates/rf-mac` | De macOS-app (AppKit) en de brug naar de Rust-kern |
 
-De Windows-interface is gebouwd met [GPUI](https://gpui.rs), het framework achter de editor Zed. We gebruiken het via onze eigen fork; wat die toevoegt staat in de FORK.md ervan: [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+De Windows-interface is gebouwd met [GPUI](https://gpui.rs), het framework achter de editor Zed. We gebruiken het via onze eigen fork; wat die toevoegt staat in de FORK.md ervan: [your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -741,9 +741,9 @@ Gratis codeondertekening geleverd door [SignPath.io](https://about.signpath.io),
 Alleen bestanden die door de releaseworkflow in GitHub Actions uit deze repository zijn gebouwd, worden ondertekend, en elke release
 wordt vóór het ondertekenen met de hand goedgekeurd. Programma's uit andere projecten die met rustyfiles worden meegeleverd, worden niet door ons ondertekend.
 
-- Committers en reviewers: [gelenmedya](https://github.com/your-username). Pull requests van andere bijdragers worden door hen
+- Committers en reviewers: [your-username](https://github.com/your-username). Pull requests van andere bijdragers worden door hen
   beoordeeld voordat ze worden samengevoegd.
-- Goedkeurders: [gelenmedya](https://github.com/your-username).
+- Goedkeurders: [your-username](https://github.com/your-username).
 
 Privacy: rustyfiles heeft geen telemetrie. Dit programma draagt geen informatie over aan andere netwerksystemen, tenzij de gebruiker
 of degene die het installeert of beheert daar uitdrukkelijk om vraagt. De verbindingen die het kan maken, en hoe je ze uitzet, staan

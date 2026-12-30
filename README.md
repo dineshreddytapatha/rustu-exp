@@ -43,7 +43,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 and ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26 on Apple silicon and Intel, beta" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux, x86-64 and ARM, beta" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -634,7 +634,7 @@ Every shortcut can be changed in Settings › Keyboard and mouse: click a comman
 
 The Windows interface is built with [GPUI](https://gpui.rs), the framework behind the Zed editor. It
 is used through our own fork; what the fork adds is in its FORK.md:
-[gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+[your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -749,9 +749,9 @@ Free code signing provided by [SignPath.io](https://about.signpath.io), certific
 Only files built from this repository by its GitHub Actions release workflow are signed, and every release is approved by hand before it
 is signed. Programs that come from other projects and ship alongside rustyfiles are not signed by us.
 
-- Committers and reviewers: [gelenmedya](https://github.com/your-username). Pull requests from other contributors are reviewed by them
+- Committers and reviewers: [your-username](https://github.com/your-username). Pull requests from other contributors are reviewed by them
   before they are merged.
-- Approvers: [gelenmedya](https://github.com/your-username).
+- Approvers: [your-username](https://github.com/your-username).
 
 Privacy: rustyfiles has no telemetry. This program will not transfer any information to other networked systems unless specifically
 requested by the user or the person installing or operating it. The connections it can make, and how to turn each off, are listed in

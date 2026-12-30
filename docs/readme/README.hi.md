@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="नवीनतम संस्करण" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="डाउनलोड" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="डाउनलोड" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 और ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="Apple silicon और Intel पर macOS 26, बीटा" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux, x86-64 और ARM, बीटा" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -546,7 +546,7 @@ cd rustyfiles
 | `crates/rustdecoder` | हमारा अपना वीडियो इंजन, प्रगति पर: MP4/MOV और MKV/WebM; H.264, HEVC, VP9 और AV1 को D3D11 Video के माध्यम से ग्राफ़िक्स कार्ड पर डिकोड किया गया, इसके परीक्षणों में ffmpeg / dav1d के साथ बिट-दर-बिट समान परिणामों के साथ; CPU पर ProRes और DNxHR; ऑडियो और A/V सिंक ([डिज़ाइन](../design/rustdecoder.md)) |
 | `macos/`, `crates/rf-mac` | macOS ऐप (AppKit) और Rust कोर के साथ इसका ब्रिज |
 
-Windows इंटरफ़ेस को [GPUI](https://gpui.rs) के साथ बनाया गया है, जो Zed संपादक के पीछे का फ़्रेमवर्क है। इसका उपयोग हमारे अपने फ़ोर्क के ज़रिए होता है; फ़ोर्क क्या जोड़ता है, यह उसकी FORK.md में है: [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui)।
+Windows इंटरफ़ेस को [GPUI](https://gpui.rs) के साथ बनाया गया है, जो Zed संपादक के पीछे का फ़्रेमवर्क है। इसका उपयोग हमारे अपने फ़ोर्क के ज़रिए होता है; फ़ोर्क क्या जोड़ता है, यह उसकी FORK.md में है: [your-username/rf-gpui](https://github.com/your-username/rf-gpui)।
 
 </details>
 
@@ -640,9 +640,9 @@ DirectLook macOS के Quick Look और Paddy Xu के [QuickLook](https://gi
 केवल इस रिपॉजिटरी से इसके GitHub Actions रिलीज़ वर्कफ़्लो द्वारा बनाई गई फ़ाइलों पर हस्ताक्षर किए जाते हैं, और हस्ताक्षर से पहले हर रिलीज़
 को हाथ से मंज़ूरी दी जाती है। दूसरे प्रोजेक्टों से आने वाले और rustyfiles के साथ भेजे जाने वाले प्रोग्रामों पर हम हस्ताक्षर नहीं करते।
 
-- कमिटर और समीक्षक: [gelenmedya](https://github.com/your-username)। अन्य योगदानकर्ताओं के पुल रिक्वेस्ट मर्ज होने से पहले उनकी
+- कमिटर और समीक्षक: [your-username](https://github.com/your-username)। अन्य योगदानकर्ताओं के पुल रिक्वेस्ट मर्ज होने से पहले उनकी
   समीक्षा से गुज़रते हैं।
-- मंज़ूरी देने वाले: [gelenmedya](https://github.com/your-username)।
+- मंज़ूरी देने वाले: [your-username](https://github.com/your-username)।
 
 गोपनीयता: rustyfiles में कोई टेलीमेट्री नहीं है। जब तक उपयोगकर्ता या इसे इंस्टॉल या संचालित करने वाला व्यक्ति विशेष रूप से अनुरोध न करे,
 यह प्रोग्राम अन्य नेटवर्क वाली प्रणालियों को कोई जानकारी नहीं भेजेगा। यह कौन-कौन से कनेक्शन बना सकता है, और हर एक को कैसे बंद करें,

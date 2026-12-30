@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="최신 버전" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="다운로드 수" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="다운로드 수" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 및 ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="Apple silicon 및 Intel용 macOS 26, 베타" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux, x86-64 및 ARM, 베타" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -630,7 +630,7 @@ cd rustyfiles
 | `crates/rustdecoder` | 작업 중인 자체 동영상 엔진: MP4/MOV와 MKV/WebM. H.264, HEVC, VP9, AV1은 그래픽 카드에서 D3D11 Video로 디코딩하며 테스트에서 ffmpeg / dav1d와 비트 단위로 일치. ProRes와 DNxHR은 CPU에서 처리. 오디오와 A/V 동기화([설계](../design/rustdecoder.md)) |
 | `macos/`, `crates/rf-mac` | macOS 앱(AppKit)과 Rust 코어를 잇는 브리지 |
 
-Windows 인터페이스는 Zed 편집기의 바탕이 되는 프레임워크 [GPUI](https://gpui.rs)로 만들었습니다. 직접 만든 포크를 통해 사용하며, 포크가 추가한 내용은 FORK.md에 있습니다. [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+Windows 인터페이스는 Zed 편집기의 바탕이 되는 프레임워크 [GPUI](https://gpui.rs)로 만들었습니다. 직접 만든 포크를 통해 사용하며, 포크가 추가한 내용은 FORK.md에 있습니다. [your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -745,9 +745,9 @@ Mark Davis의 [Cal Sans UI](https://github.com/calcom/sans-ui)를 이름을 바�
 이 저장소에서 GitHub Actions 릴리스 워크플로로 빌드한 파일만 서명하며, 모든 릴리스는 서명하기 전에 사람이
 직접 승인합니다. 다른 프로젝트에서 가져와 rustyfiles와 함께 배포하는 프로그램에는 우리가 서명하지 않습니다.
 
-- 커미터 및 검토자: [gelenmedya](https://github.com/your-username). 다른 기여자의 풀 리퀘스트는 병합하기 전에
+- 커미터 및 검토자: [your-username](https://github.com/your-username). 다른 기여자의 풀 리퀘스트는 병합하기 전에
   이 사람이 검토합니다.
-- 승인자: [gelenmedya](https://github.com/your-username).
+- 승인자: [your-username](https://github.com/your-username).
 
 개인정보 보호: rustyfiles에는 원격 분석이 없습니다. 이 프로그램은 사용자 또는 프로그램을 설치하거나 운영하는 사람이
 명시적으로 요청하지 않는 한 어떤 정보도 다른 네트워크 시스템으로 전송하지 않습니다. 프로그램이 만들 수 있는 연결과

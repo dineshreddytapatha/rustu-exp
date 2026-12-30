@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="下載次數" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="下載次數" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11，x64 與 ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="搭載 Apple 晶片或 Intel 的 macOS 26，測試版" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux，x86-64 與 ARM，測試版" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -475,7 +475,7 @@ cd rustyfiles
 | `crates/rustdecoder` | 我們自己的影片引擎，仍在開發中：MP4/MOV 與 MKV/WebM；H.264、HEVC、VP9 與 AV1 透過 D3D11 Video 在顯示卡上解碼，在其測試中與 ffmpeg / dav1d 逐位元一致；ProRes 與 DNxHR 在 CPU 上處理；音訊與 A/V 同步（[設計](../design/rustdecoder.md)） |
 | `macos/`、`crates/rf-mac` | macOS 應用程式（AppKit）及其與 Rust 核心的橋接 |
 
-Windows 介面以 [GPUI](https://gpui.rs) 建構，這是 Zed 編輯器背後的框架。我們透過自己的分支使用它，分支加入的內容請見其 FORK.md： [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui)。
+Windows 介面以 [GPUI](https://gpui.rs) 建構，這是 Zed 編輯器背後的框架。我們透過自己的分支使用它，分支加入的內容請見其 FORK.md： [your-username/rf-gpui](https://github.com/your-username/rf-gpui)。
 
 </details>
 
@@ -571,8 +571,8 @@ DirectLook 承襲 macOS Quick Look 的理念，而 [QuickLook](https://github.co
 
 只有由本儲存庫的 GitHub Actions 發行工作流程從本儲存庫建置的檔案才會簽章，而且每個版本在簽章前都要經人工核准。來自其他專案、隨 rustyfiles 一起散布的程式不由我們簽章。
 
-- 提交者與審查者：[gelenmedya](https://github.com/your-username)。其他貢獻者的 Pull Request 在合併前由他們審查。
-- 核准者：[gelenmedya](https://github.com/your-username)。
+- 提交者與審查者：[your-username](https://github.com/your-username)。其他貢獻者的 Pull Request 在合併前由他們審查。
+- 核准者：[your-username](https://github.com/your-username)。
 
 隱私權：rustyfiles 沒有任何遙測。除非使用者或安裝、執行本程式的人明確要求，本程式不會將任何資訊傳送到其他連網系統。它可能建立的連線以及如何逐一關閉，列於[隱私權政策](../../PRIVACY.md)。
 

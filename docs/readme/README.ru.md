@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="Последняя версия" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Загрузки" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="Загрузки" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 и ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26 на Apple silicon и Intel, бета" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux, x86-64 и ARM, бета" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -547,7 +547,7 @@ cd rustyfiles
 | `crates/rustdecoder` | Наш собственный видеодвижок, в разработке: MP4/MOV и MKV/WebM; H.264, HEVC, VP9 и AV1 декодируются на видеокарте через D3D11 Video, побитно совпадают с ffmpeg / dav1d в его тестах; ProRes и DNxHR на CPU; аудио и синхронизация A/V ([design](../design/rustdecoder.md)) |
 | `macos/`, `crates/rf-mac` | Приложение для macOS (AppKit) и его мост к ядру на Rust |
 
-Интерфейс Windows построен на [GPUI](https://gpui.rs), фреймворке редактора Zed. Он используется через наш собственный форк; что форк добавляет, описано в его FORK.md: [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+Интерфейс Windows построен на [GPUI](https://gpui.rs), фреймворке редактора Zed. Он используется через наш собственный форк; что форк добавляет, описано в его FORK.md: [your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -658,9 +658,9 @@ DirectLook следует идее macOS Quick Look, а [QuickLook](https://gith
 Подписываются только файлы, собранные из этого репозитория его релизным workflow в GitHub Actions, и каждый релиз перед
 подписанием одобряется вручную. Программы из других проектов, поставляемые вместе с rustyfiles, мы не подписываем.
 
-- Коммитеры и рецензенты: [gelenmedya](https://github.com/your-username). Pull request'ы других участников они проверяют
+- Коммитеры и рецензенты: [your-username](https://github.com/your-username). Pull request'ы других участников они проверяют
   перед слиянием.
-- Утверждающие: [gelenmedya](https://github.com/your-username).
+- Утверждающие: [your-username](https://github.com/your-username).
 
 Конфиденциальность: в rustyfiles нет телеметрии. Эта программа не передаёт никакую информацию другим сетевым системам, если этого прямо не запросил
 пользователь или человек, который её устанавливает или эксплуатирует. Соединения, которые она может устанавливать, и то, как отключить каждое из них, перечислены в

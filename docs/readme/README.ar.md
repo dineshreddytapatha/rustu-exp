@@ -47,7 +47,7 @@
 
 <p align="center">
   <a href="https://github.com/your-username/rustyfiles/releases/latest"><img alt="آخر إصدار" src="https://img.shields.io/github/v/release/your-username/your-repo?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="التنزيلات" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/your-username/rustyfiles/releases"><img alt="التنزيلات" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyour-username%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11، بمعالجات x64 وARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26 على معالجات Apple silicon وIntel، إصدار تجريبي" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
   <img alt="Linux، بمعالجات x86-64 وARM، إصدار تجريبي" src="https://img.shields.io/badge/Linux-x86--64_%7C_ARM_(beta)-3d3d44?labelColor=232326">
@@ -620,7 +620,7 @@ cd rustyfiles
 | `crates/rustdecoder` | محرّك الفيديو الخاص بنا، قيد العمل: MP4/MOV وMKV/WebM؛ وفك ترميز H.264 وHEVC وVP9 وAV1 على بطاقة الرسوميات عبر D3D11 Video، مطابق بتًّا ببت لـ ffmpeg / dav1d في اختباراته؛ وProRes وDNxHR على المعالج المركزي؛ والصوت ومزامنة الصوت والصورة ([التصميم](../design/rustdecoder.md)) |
 | `macos/`، `crates/rf-mac` | تطبيق macOS (AppKit) وجسره إلى نواة Rust |
 
-بُنيت واجهة Windows بـ [GPUI](https://gpui.rs)، الإطار الذي يقوم عليه محرر Zed. ونستخدمه عبر نسختنا المتفرعة (fork)، وما تضيفه موصوف في ملفها FORK.md: [gelenmedya/rf-gpui](https://github.com/your-username/rf-gpui).
+بُنيت واجهة Windows بـ [GPUI](https://gpui.rs)، الإطار الذي يقوم عليه محرر Zed. ونستخدمه عبر نسختنا المتفرعة (fork)، وما تضيفه موصوف في ملفها FORK.md: [your-username/rf-gpui](https://github.com/your-username/rf-gpui).
 
 </details>
 
@@ -734,9 +734,9 @@ rustyfiles مجاني وسيبقى مجانيًا. هؤلاء يدعمون عم�
 لا يُوقَّع إلا الملفات المبنية من هذا المستودع بواسطة سير عمل الإصدار في GitHub Actions، ويُعتمد كل إصدار يدويًا قبل
 توقيعه. البرامج القادمة من مشاريع أخرى والمرفقة مع rustyfiles لا نوقّعها نحن.
 
-- المساهمون والمراجعون: [gelenmedya](https://github.com/your-username). تُراجَع طلبات الدمج الواردة من المساهمين الآخرين من قِبَله
+- المساهمون والمراجعون: [your-username](https://github.com/your-username). تُراجَع طلبات الدمج الواردة من المساهمين الآخرين من قِبَله
   قبل دمجها.
-- المعتمِدون: [gelenmedya](https://github.com/your-username).
+- المعتمِدون: [your-username](https://github.com/your-username).
 
 الخصوصية: لا يحتوي rustyfiles على أي قياس عن بُعد (telemetry). لن ينقل هذا البرنامج أي معلومات إلى أنظمة أخرى متصلة بالشبكة ما لم
 يطلب ذلك المستخدم أو الشخص الذي يثبّته أو يشغّله صراحةً. الاتصالات التي يمكنه إجراؤها، وطريقة إيقاف كل منها، مذكورة في
